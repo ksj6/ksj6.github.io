@@ -3,30 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Kartik Jagtap researches speech recognition, self-supervised speech representations, prosody, and multimodal conversational AI." />
-  <title>Kartik Jagtap | Speech &amp; Multimodal AI</title>
+  <meta name="description" content="Kartik Jagtap — Speech recognition, self-supervised speech representations, prosody, and multimodal conversational AI." />
+  <title>Kartik Jagtap</title>
   <style>
     :root {
-      color-scheme: dark;
-      --bg: #080b12;
-      --surface: #101622;
-      --surface-raised: #151d2b;
-      --text: #edf2fb;
-      --muted: #a7b3c7;
-      --subtle: #738198;
-      --accent: #72e3d2;
-      --accent-hover: #b3fff3;
-      --purple: #a78bfa;
-      --orange: #ffb86b;
-      --border: rgba(179, 196, 220, 0.14);
-      --max-width: 1080px;
+      --bg: #ffffff;
+      --surface: #f7f9f8;
+      --text: #16181d;
+      --muted: #525866;
+      --subtle: #7e8594;
+      --border: #e6e8ec;
+      --accent: #0f766e;
+      --accent-soft: #eef6f5;
+      --max-width: 820px;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      scroll-margin-top: 6rem;
+      scroll-margin-top: 5.5rem;
     }
 
     html {
@@ -34,37 +30,37 @@
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.7;
-      font-size: 16px;
+      line-height: 1.65;
+      font-size: 15.5px;
       -webkit-font-smoothing: antialiased;
-      background-image:
-        radial-gradient(ellipse at 9% 2%, rgba(114, 227, 210, 0.11), transparent 28rem),
-        radial-gradient(ellipse at 92% 18%, rgba(167, 139, 250, 0.1), transparent 30rem);
     }
 
     a {
       color: var(--accent);
       text-decoration: none;
-      transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+      transition: opacity 0.2s ease, color 0.2s ease;
     }
 
     a:hover {
-      color: var(--accent-hover);
+      opacity: 0.72;
     }
 
-    a:focus-visible {
+    a:focus-visible,
+    button:focus-visible {
       outline: 2px solid var(--accent);
-      outline-offset: 4px;
+      outline-offset: 3px;
+      border-radius: 4px;
     }
 
+    /* Header */
     header {
       position: sticky;
       top: 0;
-      background: rgba(8, 11, 18, 0.82);
-      backdrop-filter: blur(18px);
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
       z-index: 100;
     }
@@ -72,7 +68,7 @@
     .nav-container {
       max-width: var(--max-width);
       margin: 0 auto;
-      padding: 0.8rem 1.5rem;
+      padding: 0.95rem 1.5rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -80,502 +76,377 @@
     }
 
     .nav-brand {
-      font-weight: 700;
-      font-size: 0.98rem;
+      font-weight: 650;
+      font-size: 0.95rem;
       color: var(--text);
-      letter-spacing: 0.01em;
-      white-space: nowrap;
-    }
-
-    .nav-brand span {
-      color: var(--accent);
-      margin-right: 0.45rem;
+      letter-spacing: -0.01em;
     }
 
     .nav-links {
       display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      gap: 0.35rem;
-      font-size: 0.86rem;
-      font-weight: 600;
+      gap: 1.4rem;
+      font-size: 0.87rem;
+      font-weight: 500;
     }
 
     .nav-links a {
-      color: var(--subtle);
-      padding: 0.4rem 0.7rem;
-      border-radius: 999px;
+      color: var(--muted);
     }
 
     .nav-links a:hover {
       color: var(--text);
-      background: rgba(255, 255, 255, 0.06);
+      opacity: 1;
     }
 
+    /* Layout */
     main {
       max-width: var(--max-width);
       margin: 0 auto;
-      padding: 2.5rem 1.5rem 5rem;
+      padding: 3.5rem 1.5rem 5rem;
     }
 
+    section {
+      padding: 3rem 0;
+      border-top: 1px solid var(--border);
+    }
+
+    section:first-of-type {
+      border-top: none;
+      padding-top: 0.5rem;
+      padding-bottom: 3.2rem;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 650;
+      letter-spacing: -0.015em;
+      color: var(--text);
+      margin-bottom: 1.5rem;
+    }
+
+    /* Hero */
     .hero {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) 300px;
-      gap: clamp(2rem, 6vw, 5rem);
+      grid-template-columns: minmax(0, 1fr) 185px;
+      gap: 2.5rem;
       align-items: center;
-      min-height: 490px;
-      padding: 2.5rem 0 4.5rem;
     }
 
     .hero h1 {
-      max-width: 700px;
-      font-size: clamp(2.9rem, 7vw, 5.2rem);
-      font-weight: 750;
-      letter-spacing: -0.065em;
-      line-height: 1.02;
-      margin: 0.7rem 0 0.9rem;
-    }
-
-    .hero h1 span {
-      background: linear-gradient(100deg, var(--accent), #9bc9ff 52%, var(--purple));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.55rem;
-      color: var(--accent);
-      font-size: 0.78rem;
+      font-size: clamp(2rem, 4.5vw, 2.75rem);
       font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
+      letter-spacing: -0.035em;
+      line-height: 1.12;
+      margin-bottom: 0.5rem;
     }
 
-    .eyebrow::before {
-      content: "";
-      width: 0.48rem;
-      height: 0.48rem;
-      background: var(--accent);
-      border-radius: 50%;
-      box-shadow: 0 0 16px rgba(114, 227, 210, 0.8);
-    }
-
-    .hero .subtitle {
-      color: var(--muted);
-      font-size: clamp(1.05rem, 2vw, 1.28rem);
+    .hero-role {
+      color: var(--accent);
+      font-size: 0.95rem;
       font-weight: 500;
-      margin-bottom: 1.2rem;
+      margin-bottom: 1rem;
     }
 
-    .hero-copy {
-      max-width: 690px;
+    .hero-bio {
       color: var(--muted);
-      font-size: 1.02rem;
+      font-size: 0.98rem;
+      max-width: 520px;
+      margin-bottom: 1.4rem;
     }
 
-    .hero-copy strong {
-      color: var(--text);
-    }
-
-    .social-links {
+    .hero-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.7rem;
-      margin-top: 1.6rem;
-    }
-
-    .social-btn {
-      display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
-      padding: 0.62rem 1rem;
-      font-size: 0.9rem;
-      font-weight: 650;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.035);
-      color: var(--text);
+      gap: 0.65rem 1.2rem;
+      font-size: 0.88rem;
+      font-weight: 550;
     }
 
-    .social-btn:hover,
-    .social-btn.primary {
-      transform: translateY(-2px);
-      border-color: rgba(114, 227, 210, 0.45);
-      background: rgba(114, 227, 210, 0.1);
-      color: var(--accent-hover);
+    .btn-primary {
+      display: inline-block;
+      padding: 0.45rem 0.95rem;
+      background: var(--text);
+      color: #ffffff;
+      border-radius: 6px;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent);
+      color: #ffffff;
+      opacity: 1;
+      transform: translateY(-1px);
     }
 
     .profile-photo {
       width: 100%;
-      aspect-ratio: 0.88;
-      border-radius: 28px;
-      object-fit: cover;
-      object-position: center 35%;
-      border: 1px solid rgba(114, 227, 210, 0.4);
-      background: var(--surface);
-      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45), 0 0 70px rgba(114, 227, 210, 0.1);
-      animation: portrait-float 7s ease-in-out infinite;
-    }
-
-    section {
-      padding-top: 4.7rem;
-    }
-
-    .section-heading {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .section-heading p {
-      max-width: 540px;
-      color: var(--muted);
-      font-size: 0.94rem;
-    }
-
-    h2 {
-      font-size: clamp(1.8rem, 4vw, 2.45rem);
-      font-weight: 720;
-      letter-spacing: -0.045em;
-      line-height: 1.15;
-      color: var(--text);
-      margin-bottom: 0.5rem;
-    }
-
-    .interests-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1rem;
-    }
-
-    .interest-card {
-      position: relative;
-      overflow: hidden;
-      background: linear-gradient(145deg, rgba(21, 29, 43, 0.94), rgba(13, 18, 28, 0.94));
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 1.5rem;
-      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-    }
-
-    .interest-card::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 1.5rem;
-      width: 2.5rem;
-      height: 2px;
-      background: linear-gradient(90deg, var(--accent), var(--purple));
-    }
-
-    .interest-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(114, 227, 210, 0.35);
-      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.22);
-    }
-
-    .interest-card h3,
-    .research-agenda h3 {
-      font-size: 1.08rem;
-      font-weight: 650;
-      color: var(--accent);
-      margin-bottom: 0.55rem;
-    }
-
-    .interest-card p,
-    .research-agenda p,
-    .research-agenda ul {
-      font-size: 0.94rem;
-      color: var(--muted);
-      line-height: 1.55;
-    }
-
-    .research-intro {
-      color: var(--muted);
-      margin: 0 0 1.5rem;
-      max-width: 850px;
-    }
-
-    .research-agenda {
-      margin-top: 1rem;
-      padding: 1.6rem;
-      background: linear-gradient(120deg, rgba(114, 227, 210, 0.07), rgba(167, 139, 250, 0.07));
-      border: 1px solid var(--border);
-      border-radius: 18px;
-    }
-
-    .research-agenda ul {
-      padding-left: 1.2rem;
-      margin-top: 0.8rem;
-    }
-
-    .research-agenda li + li {
-      margin-top: 0.65rem;
-    }
-
-    .pub-group-title {
-      display: flex;
-      align-items: center;
-      gap: 0.7rem;
-      color: var(--muted);
-      font-size: 0.8rem;
-      font-weight: 700;
-      letter-spacing: 0.13em;
-      text-transform: uppercase;
-      margin: 2.2rem 0 0.7rem;
-    }
-
-    .pub-item {
-      padding: 1.3rem 1.5rem;
-      border-bottom: 1px solid var(--border);
-      background: rgba(16, 22, 34, 0.72);
+      aspect-ratio: 0.92;
       border-radius: 14px;
-      margin-bottom: 0.7rem;
-      transition: border-color 0.2s ease, transform 0.2s ease;
+      object-fit: cover;
+      object-position: center 30%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      transition: transform 0.4s ease;
     }
 
-    .pub-item:hover {
-      border-color: rgba(167, 139, 250, 0.4);
-      transform: translateX(3px);
+    .profile-photo:hover {
+      transform: translateY(-3px);
     }
 
-    .pub-item:last-child {
-      border-bottom: 1px solid var(--border);
-    }
-
-    .pub-header {
+    /* Experience Timeline */
+    .exp-list {
       display: flex;
-      align-items: flex-start;
-      gap: 0.7rem;
-      flex-wrap: wrap;
-      margin-bottom: 0.35rem;
-    }
-
-    .badge {
-      font-size: 0.7rem;
-      font-weight: 750;
-      padding: 0.22rem 0.6rem;
-      border-radius: 999px;
-      white-space: nowrap;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-
-    .badge-published {
-      background: rgba(114, 227, 210, 0.12);
-      color: var(--accent);
-    }
-
-    .badge-accepted {
-      background: rgba(255, 184, 107, 0.13);
-      color: var(--orange);
-    }
-
-    .pub-title {
-      display: block;
-      flex: 1 1 100%;
-      font-weight: 600;
-      font-size: 1.08rem;
-      line-height: 1.45;
-      color: var(--text);
-    }
-
-    .pub-authors {
-      font-size: 0.9rem;
-      color: var(--muted);
-      margin-bottom: 0.25rem;
-    }
-
-    .pub-authors strong {
-      color: var(--text);
-      font-weight: 600;
-    }
-
-    .pub-venue {
-      font-size: 0.9rem;
-      color: var(--subtle);
-    }
-
-    .pub-links {
-      margin-top: 0.65rem;
-      display: flex;
-      gap: 1rem;
-      font-size: 0.82rem;
-      font-weight: 650;
-    }
-
-    .pub-links a::after {
-      content: " ↗";
-      color: var(--subtle);
+      flex-direction: column;
+      gap: 1.6rem;
     }
 
     .exp-item {
-      position: relative;
-      margin-left: 0.45rem;
-      margin-bottom: 1rem;
-      padding: 1.25rem 1.4rem 1.3rem 1.6rem;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      background: rgba(16, 22, 34, 0.66);
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .exp-item:hover {
-      border-color: rgba(114, 227, 210, 0.38);
-      transform: translateX(3px);
-    }
-
-    .exp-top {
-      display: flex;
-      justify-content: space-between;
+      display: grid;
+      grid-template-columns: 140px minmax(0, 1fr);
+      gap: 1.2rem;
       align-items: baseline;
-      flex-wrap: wrap;
-      gap: 0.5rem;
+    }
+
+    .exp-date {
+      font-size: 0.84rem;
+      color: var(--subtle);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
     }
 
     .exp-role {
       font-weight: 600;
-      font-size: 1.02rem;
+      font-size: 0.98rem;
       color: var(--text);
     }
 
-    .exp-date {
-      font-size: 0.88rem;
-      color: var(--subtle);
-      font-weight: 500;
-    }
-
     .exp-org {
-      font-size: 0.95rem;
+      font-size: 0.9rem;
       color: var(--accent);
-      font-weight: 500;
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.2rem;
     }
 
-    .exp-desc {
-      font-size: 0.93rem;
+    .exp-line {
+      font-size: 0.91rem;
       color: var(--muted);
     }
 
+    /* Research Paragraph */
+    .research-para {
+      font-size: 0.97rem;
+      color: var(--muted);
+      max-width: 720px;
+      line-height: 1.75;
+    }
+
+    /* Publications */
+    .pub-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2.2rem;
+    }
+
+    .pub-card {
+      display: grid;
+      grid-template-columns: 200px minmax(0, 1fr);
+      gap: 1.5rem;
+      align-items: start;
+      padding-bottom: 2.2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pub-card:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .pub-visual {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 112px;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .pub-card:hover .pub-visual {
+      border-color: #c7d6d4;
+      transform: translateY(-2px);
+    }
+
+    .pub-visual svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .pub-meta {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.3rem;
+    }
+
+    .pub-title {
+      font-size: 1.01rem;
+      font-weight: 620;
+      line-height: 1.38;
+      color: var(--text);
+      margin-bottom: 0.35rem;
+    }
+
+    .pub-oneliner {
+      font-size: 0.91rem;
+      color: var(--muted);
+      margin-bottom: 0.65rem;
+    }
+
+    .pub-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.84rem;
+      font-weight: 550;
+    }
+
+    .toggle-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      font: inherit;
+      color: var(--text);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      transition: color 0.2s ease;
+    }
+
+    .toggle-btn:hover {
+      color: var(--accent);
+    }
+
+    .toggle-btn .arrow {
+      display: inline-block;
+      transition: transform 0.25s ease;
+      font-size: 0.78rem;
+    }
+
+    .toggle-btn[aria-expanded="true"] .arrow {
+      transform: rotate(90deg);
+    }
+
+    .pub-details {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.3s ease, opacity 0.3s ease;
+      opacity: 0;
+    }
+
+    .pub-details > div {
+      overflow: hidden;
+    }
+
+    .pub-details.open {
+      grid-template-rows: 1fr;
+      opacity: 1;
+      margin-top: 0.85rem;
+    }
+
+    .details-inner {
+      padding: 0.9rem 1rem;
+      background: var(--surface);
+      border-radius: 8px;
+      border-left: 2px solid var(--accent);
+      font-size: 0.87rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .details-inner p + p {
+      margin-top: 0.45rem;
+    }
+
+    .details-inner strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Subtle scroll reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Footer */
     footer {
       max-width: var(--max-width);
       margin: 0 auto;
-      padding: 1.5rem;
+      padding: 1.8rem 1.5rem 2.5rem;
       border-top: 1px solid var(--border);
-      font-size: 0.85rem;
-      color: var(--subtle);
       display: flex;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 1rem;
+      gap: 0.8rem;
+      font-size: 0.84rem;
+      color: var(--subtle);
     }
 
-    @keyframes portrait-float {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-8px); }
-    }
-
-    @media (max-width: 760px) {
-      .nav-container {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 0.45rem;
-      }
-
-      .nav-links {
-        justify-content: flex-start;
-        margin-left: -0.7rem;
-      }
-
-      .hero {
-        grid-template-columns: 1fr 200px;
-        gap: 1.5rem;
-        min-height: 0;
-        padding: 2.2rem 0 3rem;
-      }
-
-      .profile-photo {
-        grid-column: 2;
-        grid-row: 1;
-        border-radius: 22px;
-      }
-
-      .hero-copy-column {
-        grid-column: 1;
-        grid-row: 1;
-      }
-
-      section {
-        padding-top: 3.5rem;
-      }
-    }
-
-    @media (max-width: 560px) {
-      main {
-        padding: 1rem 1.1rem 3.5rem;
-      }
-
+    /* Responsive */
+    @media (max-width: 680px) {
       .hero {
         grid-template-columns: 1fr;
         gap: 1.6rem;
-        padding-top: 1.8rem;
-      }
-
-      .hero-copy-column {
-        grid-column: 1;
-        grid-row: 2;
       }
 
       .profile-photo {
-        grid-column: 1;
-        grid-row: 1;
-        width: min(58vw, 220px);
+        width: 140px;
         aspect-ratio: 1;
         border-radius: 50%;
-        justify-self: center;
+        order: -1;
       }
 
-      .interests-grid {
+      .exp-item {
         grid-template-columns: 1fr;
+        gap: 0.15rem;
+      }
+
+      .pub-card {
+        grid-template-columns: 1fr;
+        gap: 0.9rem;
+      }
+
+      .pub-visual {
+        max-width: 260px;
       }
 
       .nav-links {
-        gap: 0.15rem;
-        font-size: 0.78rem;
-      }
-
-      .nav-links a {
-        padding: 0.35rem 0.55rem;
-      }
-
-      .section-heading {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-
-      .pub-item,
-      .interest-card,
-      .research-agenda {
-        padding: 1.2rem;
-      }
-
-      footer {
-        padding: 1.3rem 1.1rem;
+        gap: 0.95rem;
+        font-size: 0.83rem;
       }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      *,
-      *::before,
-      *::after {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      * {
         scroll-behavior: auto !important;
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
       }
     }
@@ -585,289 +456,349 @@
 
   <header>
     <div class="nav-container">
-      <div class="nav-brand"><span>KJ</span> Kartik Jagtap</div>
+      <a href="#home" class="nav-brand">Kartik Jagtap</a>
       <nav class="nav-links">
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
         <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Papers</a>
         <a href="#education">Education</a>
       </nav>
     </div>
   </header>
+
   <main>
+    <!-- Hero -->
     <section class="hero" id="home">
-      <div class="hero-copy-column">
-        <div class="eyebrow">Speech · Language · Multimodality</div>
-        <h1>Kartik <span>Jagtap</span></h1>
-        <div class="subtitle">Researcher in Speech &amp; Conversational AI</div>
-        <p class="hero-copy">
-          I work on <strong>automatic speech recognition, self-supervised speech representations, and conversational AI</strong>. At the Language Technologies Research Center (LTRC), IIIT Hyderabad, I investigate what speech models encode about prosody and how those representations behave across languages and acoustic conditions.
+      <div>
+        <h1>Kartik Jagtap</h1>
+        <div class="hero-role">Speech &amp; Conversational AI Researcher</div>
+        <p class="hero-bio">
+          I build speech systems that listen for more than just words—working on low-resource ASR, self-supervised prosody representations, and real-time voice AI.
         </p>
-        <p class="hero-copy">
-          My experience spans low-resource multilingual speech at BharatGen (TIH IIT Bombay) and streaming ASR at the CS-SMT Lab, IIT Madras. I am interested in speech-first systems that can understand words, vocal delivery, and visual context—and respond naturally in real time.
-        </p>
-        <div class="social-links">
-          <a href="mailto:kartikjagtap206@gmail.com" class="social-btn primary">Get in touch</a>
-          <a href="#publications" class="social-btn">Explore papers</a>
-          <a href="https://ksj6.github.io/Kartik_Jagtap_latest_research_resume.pdf" class="social-btn" target="_blank" rel="noopener">View CV</a>
-          <a href="https://github.com/ksj6" target="_blank" rel="noopener" class="social-btn">GitHub</a>
-          <a href="https://www.linkedin.com/in/kartik-jagtap-409297229" target="_blank" rel="noopener" class="social-btn">LinkedIn</a>
+        <div class="hero-links">
+          <a href="mailto:kartikjagtap206@gmail.com" class="btn-primary">Email</a>
+          <a href="https://ksj6.github.io/Kartik_Jagtap_latest_research_resume.pdf" target="_blank" rel="noopener">CV</a>
+          <a href="https://github.com/ksj6" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/kartik-jagtap-409297229" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
       <img src="https://ksj6.github.io/photo.jpeg" alt="Portrait of Kartik Jagtap" class="profile-photo" />
     </section>
 
-    <section id="research">
-      <div class="section-heading">
-        <div>
-          <div class="eyebrow">What I think about</div>
-          <h2>Research interests</h2>
+    <!-- 1. Work Experience (Priority) -->
+    <section id="experience" class="reveal">
+      <h2>Experience</h2>
+      <div class="exp-list">
+        <div class="exp-item">
+          <div class="exp-date">Jun – Oct 2026</div>
+          <div>
+            <div class="exp-role">Research Intern</div>
+            <div class="exp-org">LTRC, IIIT Hyderabad</div>
+            <div class="exp-line">Disentangling prosodic cues from lexical content in wav2vec 2.0 self-supervised representations.</div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-date">Dec 2025 – May 2026</div>
+          <div>
+            <div class="exp-role">AI Engineer</div>
+            <div class="exp-org">BharatGen, TIH IIT Bombay</div>
+            <div class="exp-line">Built multilingual ASR and Speech LLM pipelines for Indian languages using Slurm GPU clusters.</div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-date">Jun – Nov 2025</div>
+          <div>
+            <div class="exp-role">AI Engineer</div>
+            <div class="exp-org">NTT Data</div>
+            <div class="exp-line">Developed 4 Glean enterprise AI connectors (+22% retrieval speed) and CrewAI automation workflows.</div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-date">Jan – May 2025</div>
+          <div>
+            <div class="exp-role">Speech Research Intern</div>
+            <div class="exp-org">CS-SMT Speech Lab, IIT Madras</div>
+            <div class="exp-line">Optimized streaming Zipformer ASR, cutting Word Error Rate from 22% to 11%.</div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-date">May – Aug 2024</div>
+          <div>
+            <div class="exp-role">Generative AI &amp; Cloud Intern</div>
+            <div class="exp-org">TechTalks, Pune</div>
+            <div class="exp-line">Built multimodal RAG chatbot pipelines across docs and video, cutting latency by 40%.</div>
+          </div>
         </div>
       </div>
-      <p class="research-intro">
-        My interests center on building speech systems that understand more than words: they should work across languages and resource levels, respond at conversational speed, and make use of vocal delivery and visual context when available. I am especially interested in what speech models represent internally, how those representations change with speaking style, and how to evaluate them beyond transcription accuracy.
+    </section>
+
+    <!-- 2. Research Interests (One short paragraph) -->
+    <section id="research" class="reveal">
+      <h2>Research Interests</h2>
+      <p class="research-para">
+        I study what self-supervised speech models like wav2vec 2.0, HuBERT, and WavLM encode beyond transcripts—especially prosody, pitch, stress, and timing—and how to make ASR reliable for low-resource, code-mixed languages. Long term, I want to build grounded, audio-visual conversational systems that respond naturally in real time.
       </p>
-      <div class="interests-grid">
-        <div class="interest-card">
-          <h3>Self-Supervised Representations &amp; ASR</h3>
-          <p>
-            Probing models such as wav2vec 2.0, HuBERT, and WavLM to trace how acoustic detail, phonetic content, linguistic structure, speaker traits, and paralinguistic cues emerge across layers. I am interested in comparing these self-supervised representations with large-scale ASR encoders such as Whisper, and testing what transfers to downstream tasks, languages, and recording conditions.
-          </p>
-        </div>
+    </section>
 
-        <div class="interest-card">
-          <h3>Low-Resource &amp; Multilingual ASR</h3>
-          <p>
-            Improving recognition when transcribed data, compute, or language-specific tooling is limited. Directions include multilingual transfer, careful pseudo-labeling and data selection, parameter-efficient adaptation, code-switching, accent and domain robustness, and streaming inference. Evaluation should reflect the language's script and normalization conventions and report more than a single aggregate word error rate.
-          </p>
-        </div>
+    <!-- 3. Publications (One-liners + visuals from PDFs + Read more toggles) -->
+    <section id="publications" class="reveal">
+      <h2>Selected Papers &amp; Work</h2>
+      <div class="pub-list">
 
-        <div class="interest-card">
-          <h3>Prosody &amp; Paralinguistic Information</h3>
-          <p>
-            Studying pitch (F0), intensity, duration, rhythm, stress, intonation, voice quality, and timing alongside words. These signals can convey emphasis, affect, stance, turn-yielding, hesitation, and other interactional cues. A key question is how such information varies across speakers, languages, and speaking styles—and which parts are retained, entangled, or discarded by learned speech representations.
-          </p>
-        </div>
+        <!-- Paper 1: Ongoing Prosody Disentanglement -->
+        <article class="pub-card">
+          <div class="pub-visual" aria-label="Diagram: Dual-stream wav2vec2 into energy-gated pooling and four disentangled heads">
+            <svg viewBox="0 0 220 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="42" width="42" height="26" rx="5" stroke="#0f766e" stroke-width="1.4" fill="#eef6f5"/>
+              <text x="27" y="58" font-size="8" font-family="sans-serif" fill="#16181d" text-anchor="middle">Audio</text>
+              <path d="M48 55 H64" stroke="#525866" stroke-width="1.2"/>
+              <rect x="64" y="34" width="48" height="42" rx="5" stroke="#16181d" stroke-width="1.3" fill="#ffffff"/>
+              <text x="88" y="52" font-size="7.5" font-family="sans-serif" fill="#16181d" text-anchor="middle">wav2vec2</text>
+              <text x="88" y="63" font-size="6.5" font-family="sans-serif" fill="#525866" text-anchor="middle">+ RMS CIF</text>
+              <path d="M112 55 H126 M126 18 V92" stroke="#525866" stroke-width="1.1"/>
+              <path d="M126 18 H138 M126 42 H138 M126 67 H138 M126 92 H138" stroke="#525866" stroke-width="1.1"/>
+              <rect x="138" y="9" width="72" height="18" rx="4" stroke="#0f766e" stroke-width="1.2" fill="#ffffff"/>
+              <text x="174" y="21" font-size="7" font-family="sans-serif" fill="#0f766e" text-anchor="middle">Lexical (inv.)</text>
+              <rect x="138" y="33" width="72" height="18" rx="4" stroke="#16181d" stroke-width="1" fill="#ffffff"/>
+              <text x="174" y="45" font-size="7" font-family="sans-serif" fill="#16181d" text-anchor="middle">Intonation (F0)</text>
+              <rect x="138" y="58" width="72" height="18" rx="4" stroke="#16181d" stroke-width="1" fill="#ffffff"/>
+              <text x="174" y="70" font-size="7" font-family="sans-serif" fill="#16181d" text-anchor="middle">Stress (gain)</text>
+              <rect x="138" y="83" width="72" height="18" rx="4" stroke="#16181d" stroke-width="1" fill="#ffffff"/>
+              <text x="174" y="95" font-size="7" font-family="sans-serif" fill="#16181d" text-anchor="middle">Duration (time)</text>
+            </svg>
+          </div>
+          <div>
+            <div class="pub-meta">Ongoing · 2026 · LTRC, IIIT Hyderabad</div>
+            <h3 class="pub-title">Rich Self-Supervised Speech Representations for Prosodic Cues</h3>
+            <p class="pub-oneliner">An attachable energy-gated pooling layer that separates lexical identity from pitch, stress, and duration in wav2vec 2.0.</p>
+            <div class="pub-actions">
+              <button class="toggle-btn" aria-expanded="false" aria-controls="det-ssl">
+                <span class="arrow">▸</span> Read more
+              </button>
+              <a href="https://ksj6.github.io/Rich-Speech-SSL-Representations-Present-Ongoing-Work-Jagtap-Kartik-Sumant.pdf" target="_blank" rel="noopener">PDF ↗</a>
+            </div>
+            <div class="pub-details" id="det-ssl">
+              <div>
+                <div class="details-inner">
+                  <p><strong>Authors:</strong> Kartik Jagtap</p>
+                  <p>Uses dual-stream DSP perturbations (pitch shift, time stretch, gain) with Energy-Gated Continuous Integrate-and-Fire (CIF) syllable pooling to train four orthogonal latent heads—Lexical, Intonation, Stress, and Duration—without forced aligners or discrete prosody tags.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
 
-        <div class="interest-card">
-          <h3>Speech–Face &amp; Audio-Visual Learning</h3>
-          <p>
-            Connecting synchronized voice and facial dynamics through audio-visual speech recognition, lip-reading, and cross-modal representation learning. I am interested in how lip motion supports recognition in noise, and how vocal prosody relates to facial expression, gaze, head movement, and visible turn-taking signals—while distinguishing shared information from modality-specific cues and handling missing or misaligned modalities.
-          </p>
-        </div>
+        <!-- Paper 2: ICME 2027 Under Review -->
+        <article class="pub-card">
+          <div class="pub-visual" aria-label="Diagram: Hindi preprocessing to Zipformer and KenLM shallow fusion reducing WER from 17.27% to 13.80%">
+            <svg viewBox="0 0 220 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="20" width="58" height="28" rx="5" stroke="#16181d" stroke-width="1.2" fill="#ffffff"/>
+              <text x="37" y="32" font-size="7" font-family="sans-serif" fill="#16181d" text-anchor="middle">HI-EN Clean</text>
+              <text x="37" y="42" font-size="6.2" font-family="sans-serif" fill="#525866" text-anchor="middle">&amp; Normalize</text>
+              <path d="M66 34 H82" stroke="#525866" stroke-width="1.2"/>
+              <rect x="82" y="20" width="54" height="28" rx="5" stroke="#0f766e" stroke-width="1.3" fill="#eef6f5"/>
+              <text x="109" y="37" font-size="7.5" font-family="sans-serif" fill="#0f766e" text-anchor="middle">Zipformer</text>
+              <path d="M136 34 H152" stroke="#525866" stroke-width="1.2"/>
+              <rect x="82" y="64" width="54" height="24" rx="5" stroke="#16181d" stroke-width="1.1" fill="#ffffff"/>
+              <text x="109" y="79" font-size="7" font-family="sans-serif" fill="#16181d" text-anchor="middle">KenLM n-gram</text>
+              <path d="M136 76 H166 V48" stroke="#525866" stroke-width="1.1" stroke-dasharray="3 2"/>
+              <rect x="152" y="20" width="60" height="28" rx="5" stroke="#16181d" stroke-width="1.2" fill="#ffffff"/>
+              <text x="182" y="32" font-size="7" font-family="sans-serif" fill="#16181d" text-anchor="middle">Shallow Fusion</text>
+              <text x="182" y="42" font-size="6.5" font-family="sans-serif" fill="#0f766e" text-anchor="middle">WER ↓ 20.1%</text>
+              <text x="110" y="102" font-size="7" font-family="sans-serif" fill="#525866" text-anchor="middle">17.27% → 13.80% (SPRING-INX)</text>
+            </svg>
+          </div>
+          <div>
+            <div class="pub-meta">Under Review · IEEE ICME 2027</div>
+            <h3 class="pub-title">Leveraging Data Preprocessing and Shallow Fusion to Enhance Speech Recognition for Hindi</h3>
+            <p class="pub-oneliner">Modular Hindi transcription cleaning with Zipformer and KenLM shallow fusion cuts WER by 20.1% relative.</p>
+            <div class="pub-actions">
+              <button class="toggle-btn" aria-expanded="false" aria-controls="det-icme">
+                <span class="arrow">▸</span> Read more
+              </button>
+              <a href="https://ksj6.github.io/Paper-ICME-IEEE-SpeechRecognition-Under-Review-Jagtap-Kartik-Sumant.pdf" target="_blank" rel="noopener">PDF ↗</a>
+              <a href="https://ksj6.github.io/ThesisSummary-Speech-Recognition-for-Hindi-Jagtap-Kartik-Sumant.pdf" target="_blank" rel="noopener">Thesis Summary ↗</a>
+            </div>
+            <div class="pub-details" id="det-icme">
+              <div>
+                <div class="details-inner">
+                  <p><strong>Authors:</strong> Kartik Jagtap</p>
+                  <p>Tackles code-mixed English transliteration, Devanagari diacritic/morphological normalization, and utterance filtering on ~510h of SPRING-INX Hindi speech. Generalizes with consistent WER drops on KathBath (18.2% → 13.7%) and Vaani (20.4% → 15.1%).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
 
-        <div class="interest-card">
-          <h3>Conversational &amp; Real-Time Speech AI</h3>
-          <p>
-            Exploring speech-first assistants that listen and respond with low latency, rather than treating interaction as a sequence of isolated transcription and text-generation steps. Important problems include turn-taking, interruptions, backchannels, repair, endpointing, contextual memory, and producing speech whose timing and prosody fit the dialogue.
-          </p>
-        </div>
+        <!-- Paper 3: IEEE ICAITPR 2026 -->
+        <article class="pub-card">
+          <div class="pub-visual" aria-label="Bar chart comparing sentiment analysis runtime across local CPU, Colab T4, and Kaggle">
+            <svg viewBox="0 0 220 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="110" y="18" font-size="7.5" font-family="sans-serif" fill="#525866" text-anchor="middle">Naive Bayes Runtime (seconds)</text>
+              <line x1="28" y1="84" x2="196" y2="84" stroke="#cbd5e1" stroke-width="1"/>
+              <rect x="44" y="70" width="32" height="14" rx="2" fill="#0f766e"/>
+              <text x="60" y="65" font-size="7" font-family="sans-serif" fill="#16181d" text-anchor="middle">9.5s</text>
+              <text x="60" y="96" font-size="7" font-family="sans-serif" fill="#525866" text-anchor="middle">Local</text>
+              <rect x="94" y="56" width="32" height="28" rx="2" fill="#5f9ea0"/>
+              <text x="110" y="51" font-size="7" font-family="sans-serif" fill="#16181d" text-anchor="middle">20.4s</text>
+              <text x="110" y="96" font-size="7" font-family="sans-serif" fill="#525866" text-anchor="middle">Colab</text>
+              <rect x="144" y="28" width="32" height="56" rx="2" fill="#94a3b8"/>
+              <text x="160" y="23" font-size="7" font-family="sans-serif" fill="#16181d" text-anchor="middle">62.9s</text>
+              <text x="160" y="96" font-size="7" font-family="sans-serif" fill="#525866" text-anchor="middle">Kaggle</text>
+            </svg>
+          </div>
+          <div>
+            <div class="pub-meta">Accepted &amp; Presented · IEEE ICAITPR 2026</div>
+            <h3 class="pub-title">Evaluating Performance, Scalability, and Resource Efficiency of Cloud Platforms for Sentiment Analysis</h3>
+            <p class="pub-oneliner">Empirical benchmark of AWS, GCP, Colab, Kaggle, and local CPU for deploying sentiment analysis pipelines.</p>
+            <div class="pub-actions">
+              <button class="toggle-btn" aria-expanded="false" aria-controls="det-cloud">
+                <span class="arrow">▸</span> Read more
+              </button>
+              <a href="https://ksj6.github.io/Paper-ICAITPR-Cloud-Computing-IEEE-Jagtap-Kartik-Sumant.pdf" target="_blank" rel="noopener">PDF ↗</a>
+            </div>
+            <div class="pub-details" id="det-cloud">
+              <div>
+                <div class="details-inner">
+                  <p><strong>Authors:</strong> Kartik Jagtap</p>
+                  <p>Compares managed NLP services (Amazon Comprehend, GCP Vertex AI AutoML) against custom Naive Bayes notebook runs on 10,000 Walmart reviews, analyzing runtime, memory headroom, cost models, and scaling trade-offs.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
 
-        <div class="interest-card">
-          <h3>Robust Evaluation &amp; Adaptation</h3>
-          <p>
-            Measuring systems under realistic shifts in noise, microphone, accent, language, speaking rate, emotion, and visual availability. Alongside recognition quality, evaluation should consider latency, calibration, conversational timing, subgroup performance, and whether a model preserves useful paralinguistic information without confusing it with linguistic content.
-          </p>
-        </div>
-      </div>
+        <!-- Paper 4: IEEE O-COCOSDA 2024 -->
+        <article class="pub-card">
+          <div class="pub-visual" aria-label="Diagram: Merged birth and discharge spectrograms fed into Multi-View Vision Transformer">
+            <svg viewBox="0 0 220 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="24" width="38" height="44" rx="3" stroke="#0f766e" stroke-width="1.2" fill="#eef6f5"/>
+              <text x="29" y="49" font-size="6.8" font-family="sans-serif" fill="#0f766e" text-anchor="middle">Birth</text>
+              <rect x="52" y="24" width="38" height="44" rx="3" stroke="#16181d" stroke-width="1.2" fill="#ffffff"/>
+              <text x="71" y="49" font-size="6.2" font-family="sans-serif" fill="#16181d" text-anchor="middle">Discharge</text>
+              <text x="50" y="82" font-size="6.5" font-family="sans-serif" fill="#525866" text-anchor="middle">Merged Spectrogram</text>
+              <path d="M90 46 H108" stroke="#525866" stroke-width="1.2"/>
+              <rect x="108" y="28" width="54" height="36" rx="5" stroke="#16181d" stroke-width="1.2" fill="#ffffff"/>
+              <text x="135" y="44" font-size="7" font-family="sans-serif" fill="#16181d" text-anchor="middle">Multi-View</text>
+              <text x="135" y="54" font-size="7" font-family="sans-serif" fill="#0f766e" text-anchor="middle">ViT</text>
+              <path d="M162 46 H176" stroke="#525866" stroke-width="1.2"/>
+              <circle cx="193" cy="46" r="16" stroke="#0f766e" stroke-width="1.3" fill="#eef6f5"/>
+              <text x="193" y="44" font-size="6.5" font-family="sans-serif" fill="#16181d" text-anchor="middle">Same?</text>
+              <text x="193" y="53" font-size="6.5" font-family="sans-serif" fill="#0f766e" text-anchor="middle">67.8%</text>
+            </svg>
+          </div>
+          <div>
+            <div class="pub-meta">Published · IEEE O-COCOSDA 2024</div>
+            <h3 class="pub-title">Infant Cry Verification with Multi-View Self-Attention Vision Transformers</h3>
+            <p class="pub-oneliner">Verifies whether birth and discharge cries belong to the same infant using merged Mel-spectrograms and Linformer ViT.</p>
+            <div class="pub-actions">
+              <button class="toggle-btn" aria-expanded="false" aria-controls="det-cry">
+                <span class="arrow">▸</span> Read more
+              </button>
+              <a href="https://ieeexplore.ieee.org/document/10800699" target="_blank" rel="noopener">IEEE Xplore ↗</a>
+              <a href="https://ksj6.github.io/Paper-COCOSDA-IEEE-Jagtap-Kartik-Sumant.pdf" target="_blank" rel="noopener">PDF ↗</a>
+            </div>
+            <div class="pub-details" id="det-cry">
+              <div>
+                <div class="details-inner">
+                  <p><strong>Authors:</strong> Kartik Jagtap, Namita Gokavi, Sunil Saumya</p>
+                  <p>Applies circular incrementation to balance CryCeleb2023 birth/discharge pairs and merges them into 512×1024 RGB Mel-spectrograms. A 16-layer, 8-head multi-view ViT trained with Adam reaches 67.84% verification accuracy.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
 
-      <div class="research-agenda">
-        <h3>Emerging Research Directions</h3>
-        <p>
-          Conversational speech research is moving toward systems that jointly model perception and response, operate continuously, and combine speech with text and visual context. This creates opportunities—and open questions—for low-resource and multimodal research:
-        </p>
-        <ul>
-          <li><strong>From cascades to speech-native interaction:</strong> compare modular ASR–language-model–TTS pipelines with speech-to-speech and unified audio-language approaches, especially for latency, error propagation, controllability, and preservation of vocal cues.</li>
-          <li><strong>Streaming and duplex conversation:</strong> study how models decide when to listen, speak, wait, or yield the floor, and how they handle overlap, interruptions, and changing user intent in real time.</li>
-          <li><strong>More than transcript semantics:</strong> test whether self-supervised and generative speech representations encode prosodic variation, emotion, speaker state, and interactional timing—and whether those signals remain usable after adaptation or compression.</li>
-          <li><strong>Grounded audio-visual models:</strong> align speech with lip movement, facial expression, gaze, and conversational events, while testing synchronization errors, modality dropouts, privacy constraints, and cross-cultural variation.</li>
-          <li><strong>Data-efficient multilingual systems:</strong> combine cross-lingual transfer and targeted adaptation with transparent data curation and language-aware evaluation, so gains for high-resource languages do not conceal regressions elsewhere.</li>
-        </ul>
+        <!-- Paper 5: Springer ICCI 2024 -->
+        <article class="pub-card">
+          <div class="pub-visual" aria-label="Diagram: CoChi-1 sequential vs CoChi-2 parallel Coyote and Chimp optimization">
+            <svg viewBox="0 0 220 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="12" y="18" width="88" height="32" rx="5" stroke="#16181d" stroke-width="1.1" fill="#ffffff"/>
+              <text x="56" y="32" font-size="7" font-family="sans-serif" fill="#0f766e" text-anchor="middle">CoChi-1 (Stagewise)</text>
+              <text x="56" y="42" font-size="6.5" font-family="sans-serif" fill="#525866" text-anchor="middle">COA Explore → ChOA Exploit</text>
+              <rect x="12" y="60" width="88" height="32" rx="5" stroke="#16181d" stroke-width="1.1" fill="#ffffff"/>
+              <text x="56" y="74" font-size="7" font-family="sans-serif" fill="#0f766e" text-anchor="middle">CoChi-2 (Parallel)</text>
+              <text x="56" y="84" font-size="6.5" font-family="sans-serif" fill="#525866" text-anchor="middle">COA + ChOA Synchronized</text>
+              <path d="M100 34 H122 V55 H136 M100 76 H122 V55" stroke="#525866" stroke-width="1.1"/>
+              <rect x="136" y="36" width="72" height="38" rx="5" stroke="#0f766e" stroke-width="1.3" fill="#eef6f5"/>
+              <text x="172" y="52" font-size="7.2" font-family="sans-serif" fill="#16181d" text-anchor="middle">10 Benchmark</text>
+              <text x="172" y="62" font-size="6.8" font-family="sans-serif" fill="#0f766e" text-anchor="middle">Functions</text>
+            </svg>
+          </div>
+          <div>
+            <div class="pub-meta">Published · Springer ICCI 2024</div>
+            <h3 class="pub-title">A Comprehensive Hybrid Metaheuristic Algorithm: Leveraging Coyote and Chimp Optimization</h3>
+            <p class="pub-oneliner">Two hybrid optimizers (CoChi-1 and CoChi-2) balancing global exploration and local exploitation across 10 benchmarks.</p>
+            <div class="pub-actions">
+              <button class="toggle-btn" aria-expanded="false" aria-controls="det-icci">
+                <span class="arrow">▸</span> Read more
+              </button>
+              <a href="https://doi.org/10.1007/978-981-96-4539-8_4" target="_blank" rel="noopener">Springer DOI ↗</a>
+              <a href="https://ksj6.github.io/Paper-ICCI-Springer-Jagtap-Kartik-Sumant.pdf" target="_blank" rel="noopener">PDF ↗</a>
+            </div>
+            <div class="pub-details" id="det-icci">
+              <div>
+                <div class="details-inner">
+                  <p><strong>Authors:</strong> Kartik Jagtap, Dhairyashil Shendage, Utkarsh Mahadeo Khaire</p>
+                  <p>Evaluated against GA, PSO, ABC, COA, and ChOA using the Friedman test across 500 iterations. CoChi-1 excels on multimodal landscapes (Ackley, Rosenbrock), while CoChi-2 delivers higher consistency.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
       </div>
     </section>
 
-    <section id="publications">
-      <div class="section-heading">
+    <!-- 4. Education -->
+    <section id="education" class="reveal">
+      <h2>Education</h2>
+      <div class="exp-item">
+        <div class="exp-date">Dec 2021 – Jun 2025</div>
         <div>
-          <div class="eyebrow">Research output</div>
-          <h2>Selected publications</h2>
-        </div>
-        <p>Published papers, forthcoming work, ongoing research, and thesis summary.</p>
-      </div>
-
-      <div class="pub-group-title">Ongoing Research</div>
-
-      <div class="pub-item">
-        <div class="pub-header">
-          <span class="badge badge-accepted">Ongoing · 2026</span>
-          <h3 class="pub-title">Rich Self-Supervised Speech Representations for Prosodic Cues</h3>
-        </div>
-        <div class="pub-authors"><strong>Kartik Jagtap</strong></div>
-        <div class="pub-venue">LTRC, IIIT Hyderabad · Work in Progress</div>
-        <div class="exp-desc" style="margin-top: 0.45rem;">
-          Developing an attachable self-supervised learning framework to extract and disentangle prosodic cues (pitch, amplitude, stress, rhythm, and intonation) alongside acoustic and linguistic attributes for downstream ASR and expressive speech systems.
-        </div>
-        <div class="pub-links">
-          <a href="https://ksj6.github.io/Rich-Speech-SSL-Representations-Present-Ongoing-Work-Jagtap-Kartik-Sumant.pdf" target="_blank" rel="noopener">View PDF</a>
-        </div>
-      </div>
-
-      <div class="pub-group-title">Accepted · Under Review</div>
-
-      <div class="pub-item">
-        <div class="pub-header">
-          <span class="badge badge-accepted">Accepted · 2026</span>
-          <h3 class="pub-title">Evaluating Performance, Scalability, and Resource Efficiency of Cloud Platforms for Sentiment Analysis</h3>
-        </div>
-        <div class="pub-authors"><strong>Kartik Jagtap</strong></div>
-        <div class="pub-venue">IEEE ICAITPR 2026 · Accepted; forthcoming</div>
-        <div class="exp-desc" style="margin-top: 0.45rem;">
-          A comparative empirical evaluation of cloud deployment architectures for sentiment analysis, measuring model performance, scalability, runtime, and resource efficiency across cloud services.
-        </div>
-        <div class="pub-links">
-          <a href="https://ksj6.github.io/Paper-ICAITPR-Cloud-Computing-IEEE-Jagtap-Kartik-Sumant.pdf" target="_blank" rel="noopener">View PDF</a>
-        </div>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-header">
-          <span class="badge badge-accepted">Under Review · 2027</span>
-          <h3 class="pub-title">Leveraging Data Preprocessing and Shallow Fusion to Enhance Speech Recognition for Hindi</h3>
-        </div>
-        <div class="pub-authors"><strong>Kartik Jagtap</strong></div>
-        <div class="pub-venue">Submitted to IEEE ICME 2027 · Under Review</div>
-        <div class="exp-desc" style="margin-top: 0.45rem;">
-          Investigates modular Hindi transcription normalization and n-gram shallow fusion with Zipformer ASR architectures, significantly reducing Word Error Rate (WER) on the SPRING-INX Hindi speech corpus.
-        </div>
-        <div class="pub-links">
-          <a href="https://ksj6.github.io/Paper-ICME-IEEE-SpeechRecognition-Under-Review-Jagtap-Kartik-Sumant.pdf" target="_blank" rel="noopener">View PDF</a>
-          <a href="https://ksj6.github.io/ThesisSummary-Speech-Recognition-for-Hindi-Jagtap-Kartik-Sumant.pdf" target="_blank" rel="noopener">Thesis Summary PDF</a>
-        </div>
-      </div>
-
-      <div class="pub-group-title">Published</div>
-
-      <div class="pub-item">
-        <div class="pub-header">
-          <span class="badge badge-published">Published</span>
-          <h3 class="pub-title">Infant Cry Verification with Multi-View Self-Attention Vision Transformers</h3>
-        </div>
-        <div class="pub-authors"><strong>Kartik Jagtap</strong>, Namita Gokavi, and Sunil Saumya</div>
-        <div class="pub-venue">O-COCOSDA 2024 · IEEE Xplore</div>
-        <div class="exp-desc" style="margin-top: 0.45rem;">
-          Proposes a multi-view self-attention Vision Transformer framework with a spectrogram merging algorithm to verify infant cries across acoustic representations.
-        </div>
-        <div class="pub-links">
-          <a href="https://ieeexplore.ieee.org/document/10800699" target="_blank" rel="noopener">IEEE Xplore</a>
-          <a href="https://ksj6.github.io/Paper-COCOSDA-IEEE-Jagtap-Kartik-Sumant.pdf" target="_blank" rel="noopener">View PDF</a>
-        </div>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-header">
-          <span class="badge badge-published">Published</span>
-          <h3 class="pub-title">A Comprehensive Hybrid Metaheuristic Algorithm: Leveraging Coyote and Chimp Optimization for Optimal Performance</h3>
-        </div>
-        <div class="pub-authors"><strong>Kartik Jagtap</strong>, Dhairyashil Shendage, and Utkarsh Mahadeo Khaire</div>
-        <div class="pub-venue">ICCI 2024 · Algorithms for Intelligent Systems · Springer</div>
-        <div class="exp-desc" style="margin-top: 0.45rem;">
-          Introduces a hybrid metaheuristic optimization approach combining Coyote and Chimp optimization algorithms to improve convergence and optimization performance.
-        </div>
-        <div class="pub-links">
-          <a href="https://doi.org/10.1007/978-981-96-4539-8_4" target="_blank" rel="noopener">Springer DOI</a>
-          <a href="https://ksj6.github.io/Paper-ICCI-Springer-Jagtap-Kartik-Sumant.pdf" target="_blank" rel="noopener">View PDF</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience">
-      <div class="section-heading">
-        <div>
-          <div class="eyebrow">Where I have worked</div>
-          <h2>Research &amp; experience</h2>
-        </div>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-top">
-          <span class="exp-role">Research Intern</span>
-          <span class="exp-date">June 2026 &ndash; Oct 2026</span>
-        </div>
-        <div class="exp-org">Language Technologies Research Center (LTRC), IIIT Hyderabad</div>
-        <div class="exp-desc">
-          Investigating rich self-supervised speech representations for prosodic cues (pitch, amplitude, stress, rhythm, and intonation) and downstream ASR performance under controlled acoustic conditions.
-        </div>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-top">
-          <span class="exp-role">Artificial Intelligence Engineer</span>
-          <span class="exp-date">Dec 2025 &ndash; May 2026</span>
-        </div>
-        <div class="exp-org">BharatGen, TIH IIT Bombay</div>
-        <div class="exp-desc">
-          Built ASR and Speech LLM pipelines for low-resource, multilingual Indian languages across diverse acoustic conditions. Engineered data preprocessing, benchmarking, and multi-node Slurm GPU inference workflows.
-        </div>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-top">
-          <span class="exp-role">Artificial Intelligence Engineer</span>
-          <span class="exp-date">June 2025 &ndash; Nov 2025</span>
-        </div>
-        <div class="exp-org">NTT Data</div>
-        <div class="exp-desc">
-          Orchestrated 4 enterprise AI connectors for Glean—improving vectorization and semantic retrieval speeds by 22%—and built CrewAI agentic automation workflows.
-        </div>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-top">
-          <span class="exp-role">Speech Research Intern</span>
-          <span class="exp-date">Jan 2025 &ndash; May 2025</span>
-        </div>
-        <div class="exp-org">CS-SMT Speech Lab, IIT Madras</div>
-        <div class="exp-desc">
-          Conducted research on streaming ASR and speaker diarization; optimized a Zipformer-based ASR system to cut Word Error Rate (WER) from 22% to 11% while lowering real-time inference latency.
-        </div>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-top">
-          <span class="exp-role">Generative AI &amp; Cloud Intern</span>
-          <span class="exp-date">May 2024 &ndash; Aug 2024</span>
-        </div>
-        <div class="exp-org">TechTalks, Pune</div>
-        <div class="exp-desc">
-          Developed multimodal RAG chatbot pipelines over documents, images, and videos, reducing response latency by 40%.
-        </div>
-      </div>
-    </section>
-
-    <section id="education">
-      <div class="section-heading">
-        <div>
-          <div class="eyebrow">Academic background</div>
-          <h2>Education</h2>
-        </div>
-      </div>
-      <div class="exp-item" style="margin-bottom: 0;">
-        <div class="exp-top">
-          <span class="exp-role">B.Tech in Data Science and Artificial Intelligence</span>
-          <span class="exp-date">Dec 2021 &ndash; June 2025</span>
-        </div>
-        <div class="exp-org">Indian Institute of Information Technology (IIIT) Dharwad &bull; CGPA: 8.56 / 10</div>
-        <div class="exp-desc">
-          Relevant Coursework: Deep Learning for Speech and Computer Vision, Generative AI, Machine Learning, Cloud Computing, DevOps.
+          <div class="exp-role">B.Tech in Data Science and Artificial Intelligence</div>
+          <div class="exp-org">IIIT Dharwad · CGPA 8.56 / 10</div>
+          <div class="exp-line">Deep Learning for Speech &amp; Vision, Generative AI, Machine Learning, Cloud Computing.</div>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <span>&copy; 2026 Kartik Jagtap · Speech, language &amp; multimodal AI</span>
-    <a href="mailto:kartikjagtap206@gmail.com">Say hello ↗</a>
+    <span>© 2027 Kartik Jagtap</span>
+    <a href="mailto:kartikjagtap206@gmail.com">kartikjagtap206@gmail.com</a>
   </footer>
+
+  <script>
+    // Toggle "Read more" drawers
+    document.querySelectorAll('.toggle-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const panel = document.getElementById(btn.getAttribute('aria-controls'));
+        const isOpen = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!isOpen));
+        panel.classList.toggle('open', !isOpen);
+        btn.innerHTML = isOpen
+          ? '<span class="arrow">▸</span> Read more'
+          : '<span class="arrow">▸</span> Hide';
+      });
+    });
+
+    // Subtle scroll-in reveal
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
 
 </body>
 </html>
